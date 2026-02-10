@@ -1,0 +1,18 @@
+@use 'variables';
+@use 'hero';
+@use 'info';
+@use 'footer';
+@use 'rsvp';
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: variables.$bg-color;
+    color: variables.$text-color;
+}

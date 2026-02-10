@@ -1,0 +1,48 @@
+@use 'variables';
+
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, variables.$card-bg, variables.$bg-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 24px;
+
+    &__content {
+        max-width: 600px;
+    }
+
+    h1 {
+        font-size: 3rem;
+        color: variables.$primary;
+    }
+
+    &__subtitle {
+        margin: 16px 0;
+        font-size: 1.2rem;
+    }
+
+    &__date {
+        display: inline-block;
+        margin-top: 12px;
+        font-weight: bold;
+    }
+
+    &__countdown {
+        margin-top: 24px;
+        font-size: 1.4rem;
+        font-weight: bold;
+        color: #38bdf8;
+    }
+
+    @media (max-width: 768px) {
+        h1 {
+            font-size: 1.2rem;
+        }
+
+        &__countdown {
+            font-size: 2.2rem;
+        }
+    }
+}

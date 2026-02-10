@@ -1,0 +1,22 @@
+@use 'variables';
+
+.info {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    padding: 64px 24px;
+
+    &__item {
+        background-color: #020617;
+        padding: 24px;
+        border-radius: 12px;
+        text-align: center;
+    }
+
+    h2 {
+        color: variables.$primary;
+        margin-bottom: 12px;
+    }
+}
